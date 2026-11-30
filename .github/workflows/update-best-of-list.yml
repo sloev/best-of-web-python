@@ -7,9 +7,6 @@ on:
       version:
         description: "Version to use for this update"
         required: false
-  schedule:
-    - cron: "0 14 * * 4" # Every thursday at 2pm
-
 env:
   BRANCH_PREFIX: "update/"
   DEFAULT_BRANCH: "main"
